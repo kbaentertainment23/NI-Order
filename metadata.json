@@ -1,0 +1,6 @@
+{
+  "name": "Katalog Kerajinan Nusantara",
+  "description": "Sistem katalog dan pemesanan produk kerajinan tangan online terhubung ke WhatsApp dan Firebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
